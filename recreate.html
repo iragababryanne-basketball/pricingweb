@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <title>Pricing.</title>
+    <style>
+      body{
+        background-image: linear-gradient(to bottom, orange,blue,skyblue);
+         background-repeat: no-repeat;
+         background-size: cover;
+        background-attachment: fixed;
+       font-family: 'Montserrat',sans-serif;
+      }
+
+    .pricingcontainer {
+        background-color: aliceblue;
+        padding:  5px;
+        text-align: center;
+        width: 77vw;
+        margin: 100px auto;
+        border-radius: 6px;
+    }
+
+    .boxes {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr );
+        grid-template-rows: repeat(4, 1fr );
+        margin: 90px;
+        gap: 1px;
+        z-index: 100;
+        height: 420px;
+        
+    }
+    h3{
+        font-size: 17px;
+    }
+    h3 span{ font-size: 30px;}
+    button {
+    background:transparent;
+    color: black;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+   }
+    .box1 { 
+        background-color: #fff; 
+        height: 400px;
+        cursor: pointer; 
+    }
+    .box1 button {
+
+     border: 2px solid black;
+    }
+
+    .box1:hover{
+        
+            border: 2px solid rgb(39, 244, 39);
+            transform: translateY(-30px);
+            transition: transform 1s ease;
+    }
+       .box1 h1{
+        font-size: 20px;
+
+    }
+    .box2 {
+         background-color: #fff;
+         height: 400px;
+         cursor: pointer;
+         }
+         .box2:hover{
+        
+            border: 2px solid rgb(53, 234, 53);
+            transform: translateY(-30px);
+            transition: transform 1s ease;
+    }
+    .box2 button {
+
+     border: 2px solid black;
+    }
+    .box2 h1{
+     font-size: 20px;
+    }
+    .box3 {
+         background-color: #fff; 
+         height: 400px;
+         cursor: pointer;
+        }
+        .box3:hover{
+        
+            border: 2px solid rgb(46, 243, 76);
+            transform: translateY(-30px);
+            transition: transform 1s ease;
+    }
+    .box3 h1 {
+    background-color: goldenrod;
+    padding: 10px 20px; 
+    width: fit-content;  
+    margin: 0 auto;     
+    font-size: 20px;
+    color: white;        
+    border-radius: 4px;
+    }
+    .box3 button {
+    background-color: greenyellow;
+    border: none; 
+    }
+    .box4 {
+        background-color:#fff; 
+        height: 400px;
+        cursor: pointer;
+    }
+     .box4 button {
+
+     border: 2px solid black;
+    }
+    .box4 h1{
+        font-size: 20px;
+    }
+    .box4:hover{
+        
+            border: 2px solid rgb(46, 240, 46);
+            transform: translateY(-30px);
+            transition: transform 1s ease;
+    
+    }
+    .monthbox{
+       display: flex;
+       align-items: center;
+       justify-content: center;
+      margin: 10px;
+      margin-bottom: 80px;
+      
+    }
+    .boxmonthbox{
+        background-color:rgb(104, 245, 104);
+         width: 150px;
+        height: 40px;
+          display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+    .boxyearbox{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #ddd;
+        width: 150px;
+        height: 40px;
+        cursor: pointer;
+    }
+
+
+
+    </style>
+</head>
+<body>
+   
+    <section class="pricingcontainer">
+        <h1> Pricing</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br>Quia, libero dolor autem .</p>
+        <div class="monthbox">
+            <div class="boxmonthbox">Monthly</div>
+            <div class="boxyearbox">Annually</div>
+        </div>
+        <div class="boxes">
+        <div class="box box1" >
+            <h1>Free</h1>
+            <h3>$<span>49</span>/mo</h3>
+            <p style="margin: 40px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cum corporis repudiandae eaque aliquam facilis dignissimos dicta magnam quis amet, porro ratione. Quisquam veritatis odio doloremque, magni qui enim animi blanditiis!
+            </p>
+            <button>SIGN UP TODAY</button>
+        </div>
+
+        <div class=" box box2">
+            <h1>Small Business</h1>
+            <h3>$<span>99</span>/mo</h3>
+            <p style="margin: 40px;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore animi fuga ipsum velit accusantium voluptas aperiam labore, esse earum dignissimos sint? Non sed alias quam, aliquam maiores quia saepe tempore!
+            </p>
+               <button>SIGN UP TODAY</button>
+        </div>
+
+         <div class="box box3">
+            <h1>Recommended</h1>
+            <h3>$<span>219</span>/mo</h3>
+            <p style="margin: 40px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque nam amet doloribus voluptatum placeat laudantium veniam. Cum officiis impedit ex doloremque! Magnam enim ad quasi rerum porro, et explicabo vitae.</p>
+               <button>SIGN UP TODAY</button>
+        </div>
+
+          <div class="box box4">
+            <h1>Enterprise</h1>
+            <h3>$<span>419</span>/mo</h3>
+            <p style="margin: 40px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, culpa sapiente blanditiis repellendus repellat, a ad corrupti minima voluptatibus debitis tenetur odit numquam enim commodi mollitia. Repudiandae modi nihil distinctio?</p>
+               <button>SIGN UP TODAY</button>
+        </div>
+          </div>
+    </section>
+</body>
+</html>
